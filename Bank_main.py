@@ -59,10 +59,10 @@ while True:
 
     # Display the main menu
     print("\nWelcome to Smart Banking")
-    print("\n1. Create Account")
-    print("\n2. Login to Account")
-    print("\n3. Check Balance")
-    print("\n4. Exit")
+    print("1. Create Account")
+    print("2. Login to Account")
+    print("3. Check Balance")
+    print("4. Exit")
 
     choice = input("\nEnter your choice: ")
 
@@ -102,7 +102,7 @@ while True:
             print("1. Current Account")
             print("2. Savings Account")
 
-            account_choice = input("Select account type: ")
+            account_choice = input("\nSelect account type: ")
 
             # Current account operations
             if account_choice == '1':
@@ -116,7 +116,7 @@ while True:
                 # Deposit money
                 if sub_choice == '1':
                     try:
-                        amount = float(input("Enter amount to deposit: "))
+                        amount = float(input("\nEnter amount to deposit: "))
                         print(customer.deposit(amount))
                     except ValueError:
                         print("Please enter a valid number.")
@@ -124,7 +124,7 @@ while True:
                 # Withdraw money
                 elif sub_choice == '2':
                     try:
-                        amount = float(input("Enter amount to withdraw: "))
+                        amount = float(input("\nEnter amount to withdraw: "))
                         print(customer.withdraw(amount))
                     except ValueError:
                         print("Please enter a valid number.")
