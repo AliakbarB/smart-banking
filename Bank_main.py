@@ -32,7 +32,7 @@ class Customer:
     def savings_account(self):
         interest_rate = 0.02  # 2% interest rate
         interest = self.balance * interest_rate
-        return f"Savings account selected. Interest earned: {interest}"
+        return f"Current interest rate is {interest_rate * 100}%. Interest earned: {interest}."
 
     # Return the current account balance
     def get_balance(self):
@@ -135,6 +135,7 @@ while True:
             # Savings account option
             elif account_choice == '2':
                 print("\nSavings account selected.")
+                print("Calculating interest...")
                 print(customer.savings_account())
 
             else:
