@@ -32,7 +32,7 @@ class Customer:
     def savings_account(self):
         interest_rate = 0.02  # 2% interest rate
         interest = self.balance * interest_rate
-        return f"Current interest rate is {interest_rate * 100}%. Interest earned: {interest}."
+        return f"Current interest rate is {interest_rate * 100}%. Interest earned: {interest}. Total balance with interest: {self.balance + interest}."
 
     # Return the current account balance
     def get_balance(self):
